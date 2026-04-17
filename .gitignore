@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# Cache and data files
+global_serper_cache.json
+global_serper_cache_old.json
+processed_records.jsonl
+listing_dates.csv
+
+# Log files
+*.log
+
+# Misc
+1
+x
